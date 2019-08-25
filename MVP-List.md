@@ -18,3 +18,5 @@ Base idea is for teachers of special needs students to be able to communicate to
 * Users can create and view comments
 * Users can post comments under reviews addressing questions or concerns
 
+### 5. Phone app
+* Application can be viewed either with a website or on a phone application
