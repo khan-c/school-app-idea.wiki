@@ -1,6 +1,7 @@
 ## `users`
-### Build custom user model to extend over Django's existing user model
-* more to cover cases where we want to add more to the user model like profile images
+### Build custom user model to extend over Django's existing user model (adding some foreign keys and maybe profile image)
+
+
 |**column**        |**data type**|**details**                   |
 |:-----------------|:------------|:-----------------------------|
 |`img_url`         |string       |not null                      |
