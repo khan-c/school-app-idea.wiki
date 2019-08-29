@@ -4,26 +4,30 @@
 
 |**column**        |**data type**|**details**                   |
 |:-----------------|:------------|:-----------------------------|
-|`img_url`         |string       |not null                      |
-|`teacher_id`      |integer      |not null, foreign key         |
-|`parent_id`       |integer      |not null, foreign key         |
+|`profile_pic`     |imageField   |not null                      |
+|`teachers`        |manytomany   |not null, foreign key         |
+|`parents`         |manytomany   |not null, foreign key         |
+|`birthdate`       |date         |null                          |
+|`age`             |integerfield |not null                      |
+|`role`            |charfield    |not null                      |
+
 
 ## `reviews`
 |**column**        |**data type**|**details**                    |
 |------------------|-------------|-------------------------------|
-|`id`              |integer      |not null, primary key          |
+|`id`              |integerfield |not null, primary key          |
 |`title`           |charfield    |not null                       |
 |`body`            |textfield    |not null                       |
-|`teacher_id`      |integer      |not null, indexed, foreign key |
-|`student_id`      |integer      |not null, indexed, foreign key |
-|`score`           |integer      |not null                       |
+|`teacher`         |onetoone     |not null, indexed, foreign key |
+|`student`         |onetoone     |not null, indexed, foreign key |
+|`score`           |integerfield |not null                       |
 |`created_at`      |datetime     |not null                       |
 
 ## `comments`
 |**column**        |**data type**|**details**                    |
 |------------------|-------------|-------------------------------|
-|`id`              |integer      |not null, primary key          |
+|`id`              |integerfield |not null, primary key          |
 |`body`            |textfield    |not null                       |
-|`author_id`       |integer      |not null, indexed, foreign key |
-|`review_id`       |integer      |not null, indexed, foreign key |
+|`author`          |onetoone     |not null, indexed, foreign key |
+|`review`          |onetoone     |not null, indexed, foreign key |
 |`created_at`      |datetime     |not null                       |
